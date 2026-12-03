@@ -2,7 +2,7 @@
 
 Uma página de receita responsiva para um ovo frito, desenvolvida como parte de um desafio do Frontend Mentor. O projeto foi implementado com HTML semântico e CSS moderno, com foco em acessibilidade e responsividade para dispositivos móveis.
 
-[Demo ao vivo](https://your-username.github.io/egg-recipe/) • [Desafio no Frontend Mentor](https://www.frontendmentor.io/challenges/recipe-page-KiTsR8QQKm?tab=submit)
+[Demo ao vivo](https://mavi-alt.github.io/egg-recipe/) • [Desafio no Frontend Mentor](https://www.frontendmentor.io/challenges/recipe-page-KiTsR8QQKm?tab=submit)
 
 ![Captura de tela do projeto Egg Recipe](./images/Image.png)
 
